@@ -52,7 +52,7 @@ The wiki is for developers who want to:
 - Build scalable and maintainable applications
 - Stay flexible in language and UI choices
 
-SubstrateMC is designed so you can use it from your favorite programming language whether it's `**JavaScript**`, `**Python**`, `**Java**`, or any other language.
+SubstrateMC is designed so you can use it from your favorite programming language whether it's **`JavaScript`**, **`Python`**, **`Java`**, or any other language.
 
 ## Project Status
 
