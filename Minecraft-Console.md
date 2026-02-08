@@ -1,4 +1,4 @@
-# Streaming Console
+# Streaming Console Output
 
 In this section we will learn how to get console output from a SubstrateMC server and how to send commands to the server.
 Getting the console output from a server.
@@ -36,6 +36,8 @@ ws.onmessage = (e) => {
 
 this will send a `get_console_output` request to the server and reads the output. This code should theoretically work.
 The server will send the history of the console output once if console output is requested after that it will send the output as it is generated.
+
+# Sending Commands
 
 Now that we know how to get console output the next natural step would be to send commands to the server.
 For that we also need to send a JSON payload to the server.
